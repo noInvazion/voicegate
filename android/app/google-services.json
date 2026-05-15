@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "173127367789",
+    "project_id": "voice-gate-21741",
+    "storage_bucket": "voice-gate-21741.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:173127367789:android:2a148451a1a21029c01364",
+        "android_client_info": {
+          "package_name": "com.example.voice_gate"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAf0Qv9N6q06ScG_ZwqH_dlhuHKE6_L9fo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
